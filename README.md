@@ -82,7 +82,7 @@ The look is based on the *bahi-khata*, the cloth-bound ledger Indian businesses 
 * unsaved work is always highlighted in haldi yellow, like a marker
 * colours: chalk `#F2F4F3`, indigo ink `#1C2333`, sindoor `#B3263E`, haldi `#E0A526`, peacock `#156B73`
 * type: [Anek Latin](https://fonts.google.com/specimen/Anek+Latin), designed by Ek Type, a type foundry in Mumbai
-* data in ₹ lakh and crore, Indian zones (North, South, East, West, Central, North-East) and cities, and periods based on the Indian financial year
+* data in ₹ lakh and crore, Indian zones (North, South, East, West, Central, North-East) and cities, and periods based on the Indian financial year 
 
 ## Architecture
 
