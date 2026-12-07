@@ -105,11 +105,3 @@ The look is based on the *bahi-khata*, the cloth-bound ledger Indian businesses 
 
 **Render.com**: New → Web Service → connect the repo → Build command: *(none)*, Start command: `npm start`.
 Railway, Fly.io, or any VPS running `node server.js` also work. Note: SSE needs a host that allows long-lived HTTP connections, which all of these do.
-
-## What's next (for the pitch)
-
-* Swap the per-field registers for a CRDT (Yjs or Automerge) to get character-level merging of long text.
-* End-to-end encrypt session snapshots, so the server never sees unsaved drafts.
-* Sync the Time Machine across devices, so you can rewind work that was done on another device.
-* Learn each user's connectivity patterns (for example, the daily commute) to make predictions days ahead, not just seconds ahead.
-* An SDK: `stateSync.capture(key, value)` so any web app can become resumable.
